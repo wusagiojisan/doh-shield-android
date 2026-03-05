@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android local config（含 SDK 路徑與 keystore 資訊，不進版控）
+local.properties
+
+# Keystore（憑證檔案，絕不進版控）
+*.keystore
+*.jks
+*.p8
+*.pem
+*.cer
+*.p12
+AuthKey_*.p8
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Android Studio generated
+captures/
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
+
+# Claude
+.claude/

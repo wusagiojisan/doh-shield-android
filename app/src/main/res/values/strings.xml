@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DOH Shield</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings_cd">Settings</string>
+    <string name="home_btn_connected_cd">Connected</string>
+    <string name="home_btn_disconnected_cd">Disconnected</string>
+    <string name="home_btn_stop">Tap to Stop</string>
+    <string name="home_btn_connecting">Connecting\u2026</string>
+    <string name="home_btn_retry">Retry</string>
+    <string name="home_btn_start">Tap to Start</string>
+    <string name="home_status_connected">DNS Encryption Active</string>
+    <string name="home_status_connecting">Connecting\u2026</string>
+    <string name="home_status_error">Error: %1$s</string>
+    <string name="home_status_disconnected">Unprotected</string>
+    <string name="home_stat_total">Total Queries</string>
+    <string name="home_stat_cached">Cache Hits</string>
+    <string name="home_stat_avg_response">Avg Response</string>
+    <string name="home_query_log_btn">Query Log</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_back_cd">Back</string>
+    <string name="settings_doh_server_section">DoH Server</string>
+    <string name="settings_use_custom_server">Use Custom Server</string>
+    <string name="settings_custom_url_label">Custom DoH URL</string>
+    <string name="settings_custom_url_placeholder">https://your-server/dns-query</string>
+    <string name="settings_custom_url_error">Please enter a valid URL</string>
+    <string name="settings_custom_url_active">✓ Active</string>
+    <string name="settings_custom_url_hint">Enter URL, enable toggle above, then save</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_privacy_section">Privacy</string>
+    <string name="settings_query_log">Query Log</string>
+    <string name="settings_query_log_desc">Log DNS queries locally only</string>
+    <string name="settings_app_management_section">App Management</string>
+    <string name="settings_app_exclusion">App Exclusion List</string>
+    <string name="settings_app_exclusion_desc">Choose apps to bypass VPN</string>
+    <string name="settings_current_server_section">Current Server</string>
+    <string name="settings_cloudflare_default">Cloudflare (Default)</string>
+
+    <!-- Query Log Screen -->
+    <string name="query_log_title">Query Log</string>
+    <string name="query_log_delete_cd">Clear logs</string>
+    <string name="query_log_empty">No query logs yet</string>
+    <string name="query_log_cache_label">Cache</string>
+    <string name="query_log_search_hint">Search domain…</string>
+    <string name="query_log_search_clear_cd">Clear search</string>
+    <string name="query_log_filter_all">All</string>
+
+    <!-- App Exclusion Screen -->
+    <string name="app_exclusion_title">App Exclusion List</string>
+    <string name="app_exclusion_desc">Excluded apps bypass VPN to avoid detection</string>
+    <string name="app_exclusion_restarting">Updated, restarting VPN\u2026</string>
+
+    <!-- VPN Notification -->
+    <string name="notification_channel_name">DOH Shield VPN</string>
+    <string name="notification_channel_desc">DNS encryption protection active</string>
+    <string name="notification_title">DOH Shield</string>
+    <string name="notification_content">DNS encryption active</string>
+
+    <!-- Language Selection -->
+    <string name="settings_language_section">Language</string>
+    <string name="settings_language_system">System Default</string>
+    <string name="settings_language_zh_tw">繁體中文</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ja">日本語</string>
+
+    <!-- VPN Permission Rationale -->
+    <string name="vpn_rationale_title">Your privacy is not affected</string>
+    <string name="vpn_rationale_body">DOH Shield only encrypts the query process between your device and the DNS server. We have no access to what you actually browse.\n\nAndroid shows a \"monitor network traffic\" warning for all VPN apps. It\'s a standard system message, not a description of what we do.</string>
+    <string name="vpn_rationale_continue">Got it</string>
+    <string name="vpn_rationale_cancel">Cancel</string>
+
+    <!-- Notification Permission Rationale -->
+    <string name="notif_rationale_title">Status Bar Icon</string>
+    <string name="notif_rationale_body">When the VPN is running, a small icon will appear in the status bar so you can confirm protection is active. VPN works normally even if you decline.</string>
+    <string name="notif_rationale_allow">Allow</string>
+    <string name="notif_rationale_skip">Skip</string>
+
+    <!-- VPN Errors -->
+    <string name="vpn_error_interface">Failed to create VPN interface</string>
+    <string name="vpn_error_unknown">Unknown error</string>
+</resources>

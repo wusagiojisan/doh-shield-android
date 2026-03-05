@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DOH Shield</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings_cd">設定</string>
+    <string name="home_btn_connected_cd">接続済み</string>
+    <string name="home_btn_disconnected_cd">未接続</string>
+    <string name="home_btn_stop">タップして停止</string>
+    <string name="home_btn_connecting">接続中…</string>
+    <string name="home_btn_retry">再試行</string>
+    <string name="home_btn_start">タップして開始</string>
+    <string name="home_status_connected">DNS暗号化保護中</string>
+    <string name="home_status_connecting">接続中…</string>
+    <string name="home_status_error">エラー: %1$s</string>
+    <string name="home_status_disconnected">未保護</string>
+    <string name="home_stat_total">総クエリ</string>
+    <string name="home_stat_cached">キャッシュヒット</string>
+    <string name="home_stat_avg_response">平均応答時間</string>
+    <string name="home_query_log_btn">クエリログ</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">設定</string>
+    <string name="settings_back_cd">戻る</string>
+    <string name="settings_doh_server_section">DoHサーバー</string>
+    <string name="settings_use_custom_server">カスタムサーバーを使用</string>
+    <string name="settings_custom_url_label">カスタムDoH URL</string>
+    <string name="settings_custom_url_placeholder">https://your-server/dns-query</string>
+    <string name="settings_custom_url_error">有効なURLを入力してください</string>
+    <string name="settings_custom_url_active">✓ 使用中</string>
+    <string name="settings_custom_url_hint">URLを入力後、上のスイッチをONにして保存</string>
+    <string name="settings_save">保存</string>
+    <string name="settings_privacy_section">プライバシー</string>
+    <string name="settings_query_log">クエリログ</string>
+    <string name="settings_query_log_desc">DNSクエリをローカルのみに記録</string>
+    <string name="settings_app_management_section">アプリ管理</string>
+    <string name="settings_app_exclusion">アプリ除外リスト</string>
+    <string name="settings_app_exclusion_desc">VPNをバイパスするアプリを選択</string>
+    <string name="settings_current_server_section">現在使用中</string>
+    <string name="settings_cloudflare_default">Cloudflare（デフォルト）</string>
+
+    <!-- Query Log Screen -->
+    <string name="query_log_title">クエリログ</string>
+    <string name="query_log_delete_cd">ログを削除</string>
+    <string name="query_log_empty">クエリログがありません</string>
+    <string name="query_log_cache_label">キャッシュ</string>
+    <string name="query_log_search_hint">ドメインを検索…</string>
+    <string name="query_log_search_clear_cd">検索をクリア</string>
+    <string name="query_log_filter_all">すべて</string>
+
+    <!-- App Exclusion Screen -->
+    <string name="app_exclusion_title">アプリ除外リスト</string>
+    <string name="app_exclusion_desc">除外アプリはVPNをバイパスし、検出を回避</string>
+    <string name="app_exclusion_restarting">更新しました、VPNを再起動中…</string>
+
+    <!-- VPN Notification -->
+    <string name="notification_channel_name">DOH Shield VPN</string>
+    <string name="notification_channel_desc">DNS暗号化保護が動作中</string>
+    <string name="notification_title">DOH Shield</string>
+    <string name="notification_content">DNS暗号化保護中</string>
+
+    <!-- VPN Permission Rationale -->
+    <string name="vpn_rationale_title">プライバシーには影響しません</string>
+    <string name="vpn_rationale_body">DOH ShieldはあなたのデバイスとDNSサーバー間のクエリ通信を暗号化するだけです。実際に閲覧しているサイトは一切見えません。\n\nAndroidはすべてのVPNアプリに「ネットワークトラフィックを監視する」という警告を表示します。これはシステムの定型文であり、私たちの動作を表すものではありません。</string>
+    <string name="vpn_rationale_continue">わかった</string>
+    <string name="vpn_rationale_cancel">キャンセル</string>
+
+    <!-- Notification Permission Rationale -->
+    <string name="notif_rationale_title">ステータスバーアイコン</string>
+    <string name="notif_rationale_body">VPN実行中はステータスバーにアイコンが表示され、保護状態をいつでも確認できます。許可しなくてもVPNは正常に動作します。</string>
+    <string name="notif_rationale_allow">許可</string>
+    <string name="notif_rationale_skip">スキップ</string>
+
+    <!-- VPN Errors -->
+    <string name="vpn_error_interface">VPNインターフェースの作成に失敗</string>
+    <string name="vpn_error_unknown">不明なエラー</string>
+
+    <!-- Language Selection -->
+    <string name="settings_language_section">言語</string>
+    <string name="settings_language_system">システムデフォルト</string>
+    <string name="settings_language_zh_tw">繁體中文</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ja">日本語</string>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DOH Shield</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings_cd">設定</string>
+    <string name="home_btn_connected_cd">已連線</string>
+    <string name="home_btn_disconnected_cd">未連線</string>
+    <string name="home_btn_stop">點擊停止</string>
+    <string name="home_btn_connecting">連線中…</string>
+    <string name="home_btn_retry">重試</string>
+    <string name="home_btn_start">點擊啟動</string>
+    <string name="home_status_connected">DNS 加密保護中</string>
+    <string name="home_status_connecting">正在建立連線…</string>
+    <string name="home_status_error">錯誤: %1$s</string>
+    <string name="home_status_disconnected">未保護</string>
+    <string name="home_stat_total">總查詢</string>
+    <string name="home_stat_cached">快取命中</string>
+    <string name="home_stat_avg_response">平均回應</string>
+    <string name="home_query_log_btn">查詢紀錄</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">設定</string>
+    <string name="settings_back_cd">返回</string>
+    <string name="settings_doh_server_section">DoH 伺服器</string>
+    <string name="settings_use_custom_server">使用自訂伺服器</string>
+    <string name="settings_custom_url_label">自訂 DoH URL</string>
+    <string name="settings_custom_url_placeholder">https://your-server/dns-query</string>
+    <string name="settings_custom_url_error">請輸入有效的 URL</string>
+    <string name="settings_custom_url_active">✓ 使用中</string>
+    <string name="settings_custom_url_hint">輸入後開啟上方開關，再點儲存</string>
+    <string name="settings_save">儲存</string>
+    <string name="settings_privacy_section">隱私</string>
+    <string name="settings_query_log">查詢紀錄</string>
+    <string name="settings_query_log_desc">記錄每筆 DNS 查詢，僅存於本機</string>
+    <string name="settings_app_management_section">App 管理</string>
+    <string name="settings_app_exclusion">App 排除清單</string>
+    <string name="settings_app_exclusion_desc">設定哪些 App 不走 VPN</string>
+    <string name="settings_current_server_section">目前使用</string>
+    <string name="settings_cloudflare_default">Cloudflare（預設）</string>
+
+    <!-- Query Log Screen -->
+    <string name="query_log_title">查詢紀錄</string>
+    <string name="query_log_delete_cd">清除紀錄</string>
+    <string name="query_log_empty">尚無查詢紀錄</string>
+    <string name="query_log_cache_label">快取</string>
+    <string name="query_log_search_hint">搜尋網域…</string>
+    <string name="query_log_search_clear_cd">清除搜尋</string>
+    <string name="query_log_filter_all">全部</string>
+
+    <!-- App Exclusion Screen -->
+    <string name="app_exclusion_title">App 排除清單</string>
+    <string name="app_exclusion_desc">排除的 App 不走 VPN，可避免被偵測</string>
+    <string name="app_exclusion_restarting">已更新，正在重啟 VPN…</string>
+
+    <!-- VPN Notification -->
+    <string name="notification_channel_name">DOH Shield VPN</string>
+    <string name="notification_channel_desc">DNS 加密保護運行中</string>
+    <string name="notification_title">DOH Shield</string>
+    <string name="notification_content">DNS 加密保護運行中</string>
+
+    <!-- VPN Permission Rationale -->
+    <string name="vpn_rationale_title">你的隱私不受影響</string>
+    <string name="vpn_rationale_body">DOH Shield 只加密你的裝置與 DNS 伺服器之間的查詢過程。你實際在瀏覽什麼，我們完全看不到。\n\nAndroid 對所有 VPN App 都會顯示「監控網路流量」的警告，那是系統的制式文字，不代表我們有監控你。</string>
+    <string name="vpn_rationale_continue">了解</string>
+    <string name="vpn_rationale_cancel">取消</string>
+
+    <!-- Notification Permission Rationale -->
+    <string name="notif_rationale_title">狀態列圖示</string>
+    <string name="notif_rationale_body">VPN 運行時，狀態列會顯示一個小圖示，讓你隨時確認保護是否啟動中。不允許也不影響 VPN 功能。</string>
+    <string name="notif_rationale_allow">允許</string>
+    <string name="notif_rationale_skip">略過</string>
+
+    <!-- VPN Errors -->
+    <string name="vpn_error_interface">無法建立 VPN 介面</string>
+    <string name="vpn_error_unknown">未知錯誤</string>
+
+    <!-- Language Selection -->
+    <string name="settings_language_section">語言</string>
+    <string name="settings_language_system">系統預設</string>
+    <string name="settings_language_zh_tw">繁體中文</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ja">日本語</string>
+</resources>
